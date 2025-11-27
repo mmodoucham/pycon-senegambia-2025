@@ -1,0 +1,19 @@
+{
+  "name": "testing-debugging-js-ts-workshop",
+  "version": "1.0.0",
+  "description": "PyCon Senegambia workshop: Testing & Debugging Like a Pro in JavaScript & TypeScript",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest --coverage"
+  },
+  "author": "Mo Cham",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0",
+    "vitest": "^2.0.0"
+  }
+}

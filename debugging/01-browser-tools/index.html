@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Debug Like a Pro – Browser Demo</title>
+        <style>
+            body {
+                font-family:
+                    system-ui,
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    "Segoe UI",
+                    sans-serif;
+                max-width: 800px;
+                margin: 40px auto;
+                line-height: 1.5;
+            }
+
+            button {
+                padding: 8px 14px;
+                margin: 4px 0;
+                cursor: pointer;
+            }
+
+            .card {
+                border: 1px solid #ddd;
+                border-radius: 6px;
+                padding: 16px;
+                margin-bottom: 20px;
+            }
+
+            code {
+                background: #f6f6f6;
+                padding: 2px 4px;
+                border-radius: 4px;
+            }
+
+            #output {
+                margin-top: 10px;
+                padding: 8px;
+                border-radius: 4px;
+                background: #f9f9f9;
+                min-height: 24px;
+                white-space: pre-wrap;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Debug Like a Pro – Chrome DevTools Demo</h1>
+        <p>
+            Use this page to demonstrate:
+            <strong>breakpoints, stepping, watches,</strong> and reading the
+            <strong>call stack</strong>.
+        </p>
+
+        <div class="card">
+            <h2>1. Logic Bug – Average Order Value</h2>
+            <p>
+                Click the button and see if the calculated average makes sense.
+            </p>
+            <button id="btn-aov">Calculate AOV</button>
+            <div id="aov-output"></div>
+        </div>
+
+        <div class="card">
+            <h2>2. Async Bug – Load User Profile</h2>
+            <p>Click and see how timing / async works.</p>
+            <button id="btn-user">Load User</button>
+            <div id="user-output"></div>
+        </div>
+
+        <div class="card">
+            <h2>3. DOM Bug – Button Not Working As Expected</h2>
+            <p>
+                Try to click this button and see if the count matches what you'd
+                expect.
+            </p>
+            <button id="btn-counter">Increase Counter</button>
+            <div id="counter-output"></div>
+        </div>
+
+        <div class="card">
+            <h2>4. Suggested DevTools Flow</h2>
+            <ol>
+                <li>Open DevTools → <strong>Sources</strong> tab.</li>
+                <li>Open <code>app.js</code>.</li>
+                <li>
+                    Set breakpoints in <code>calculateAverageOrderValue</code>,
+                    <code>loadUser</code>, and the counter click handler.
+                </li>
+                <li>Use step over / into / out and watch variables.</li>
+            </ol>
+        </div>
+
+        <script src="app.js" defer></script>
+    </body>
+</html>
